@@ -3,6 +3,8 @@
 A Discord bot that detects image generation metadata in uploaded PNG files and replies with an embed.
 Based on [discord-bot-template](https://github.com/caru-ini/discord-bot-template) (Bun + TypeScript + discord.js v14).
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/genmeta-bot?referralCode=DIAbPh&utm_medium=integration&utm_source=template&utm_campaign=generic)
+
 ## Features
 
 - Detects **NovelAI**, **A1111 (Stable Diffusion WebUI)**, and **Forge** metadata
