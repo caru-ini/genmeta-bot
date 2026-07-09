@@ -1,5 +1,7 @@
 # genmeta-bot
 
+![Banner](docs/images/bot-banner.png)
+
 A Discord bot that detects image generation metadata in uploaded PNG files and replies with an embed.
 Based on [discord-bot-template](https://github.com/caru-ini/discord-bot-template) (Bun + TypeScript + discord.js v14).
 
